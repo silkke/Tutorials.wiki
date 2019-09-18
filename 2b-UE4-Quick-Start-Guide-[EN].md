@@ -81,7 +81,7 @@ To change the scene after the login scene, change the name of the level to be lo
 
 ### Recover his extra characters:
 
-**- /!\ Do the tutorial on adding** [extras](https://github.com/silkke/SilkkeConnectUE4/wiki/Silkke-Figuration-%5BEN%5D)
+**- /!\ Do the tutorial on adding** [extras](https://github.com/silkke/Tutorials/wiki/4-Silkke-Figuration-%5BEN%5D)
 
 To retrieve the list of extras on your account, you will need to retrieve the "**SilkkeAPI**" present on your scene and initialize it (**initSilkkeAPI **function).
 
