@@ -39,7 +39,7 @@
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_figuration.jpg)
 
-- Si vous avez entré les ids de votre application et respecter le tutoriel de [Figuration](https://github.com/silkke/SilkkeConnectUnity3D/wiki/Silkke-Figuration-%5BEN%5D), vous allez récupérer les Avatars disponible.
+- Si vous avez entré les ids de votre application et respecter le tutoriel de [Figuration](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BFR%5D), vous allez récupérer les Avatars disponible.
 
 Maintenant vous pouvez développer autour de l‘Avatar.
 
