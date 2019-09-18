@@ -12,7 +12,7 @@
 
 &emsp; &emsp; - [ControlRig](https://docs.unrealengine.com/en-US/Engine/Animation/ControlRig/index.html)
 
-&emsp; &emsp; - **SilkkePak** (Silkke plugin)
+&emsp; &emsp; - [SilkkePak](https://github.com/silkke/SilkkeConnectUE4) (Silkke plugin)
 
 &emsp; &emsp; - [Low Entry - Extended Standard Library](https://www.unrealengine.com/marketplace/en-US/slug/low-entry-extended-standard-library)
 
