@@ -1,4 +1,11 @@
-# Welcome to the Tutorials wiki!
+# Welcome to the silkke tutorials wiki!
+
+
+<p align="center">
+  <img width="256" height="256" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/silkke_logo_300dpi.png">
+</p>
+
+
 
 <p align="center">
   <img src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_unity_ue4.png">
