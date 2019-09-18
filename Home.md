@@ -17,10 +17,15 @@
 ### Toutes les informations concernant le connecteur et son utilisation se trouvent ici.
 
 1- [Inscription développeur](https://github.com/silkke/Tutorials/wiki/1-Developer-registration-%5BFR%5D)
+
 2a- [Unity Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2a-Unity-Quick-Start-Guide-%5BFR%5D)
+
 2b- [UE4 Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2b-UE4-Quick-Start-Guide-%5BFR%5D)
+
 3- [Figuration](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BFR%5D)
+
 4- [UE4 animations](https://github.com/silkke/Tutorials/wiki/4-UE4-How-to-adapt-animation-to-avatars-%5BFR%5D)
+
 5- [Optimisation du squelette](https://github.com/silkke/Tutorials/wiki/5-Skeleton-optimization-%5BFR%5D)
 
 ## [EN]
@@ -29,8 +34,13 @@
 ### All information about the connector and its use can be found here.
 
 1- [Developer registration](https://github.com/silkke/Tutorials/wiki/1-Developer-registration-%5BEN%5D)
+
 2a- [Unity Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2a-Unity-Quick-Start-Guide-%5BEN%5D)
+
 2b- [UE4 Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2b-UE4-Quick-Start-Guide-%5BEN%5D)
+
 3- [Extras](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BEN%5D)
+
 4- [UE4 animations](https://github.com/silkke/Tutorials/wiki/4-UE4-How-to-adapt-animation-to-avatars-%5BEN%5D)
+
 5- [Skeleton optimization](https://github.com/silkke/Tutorials/wiki/5-Skeleton-optimization-%5BEN%5D)
