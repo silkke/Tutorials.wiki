@@ -81,7 +81,7 @@ Pour modifier la scène qui suit celle de login, changer le nom du niveau à cha
 
 ### Récupérer ses figurants :
 
-**- /!\ Suivre le tutoriel sur l'ajout de** [Figurants](https://github.com/silkke/Tutorials/wiki/4-Silkke-Figuration-%5BFR%5D)
+**- /!\ Suivre le tutoriel sur l'ajout de** [Figurants](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BFR%5D)
 
 Pour récupérer la liste des figurants sur votre compte, il vous faudra récupérer le ‘**SilkkeAPI**’ présent sur votre scène et l’initialiser (fonction **initSilkkeAPI**).
 
