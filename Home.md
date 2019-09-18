@@ -1,5 +1,9 @@
 # Welcome to the Tutorials wiki!
 
+<p align="center">
+  <img src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_unity_ue4.png">
+</p>
+
 ## [FR]
 
 ### Vous êtes développeur et vous souhaitez utiliser le connecteur silkke afin de pouvoir intégrer des Avatars dans vos applications Unreal Engine 4 ou Unity ?
