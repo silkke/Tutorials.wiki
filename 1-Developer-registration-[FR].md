@@ -1,4 +1,4 @@
-## Créez une application sur [developer.silkke.net](developer.silkke.net)
+## Créez une application sur [developer.silkke.net](https://developer.silkke.net)
 
 - Cliquez sur le bouton : “Créer une application”
 
