@@ -16,9 +16,11 @@
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_build_settings.jpg)
 
-- L’Avatar sera instancié sur la scène 'Demo'. Vous pouvez changer l'id de la scène qui suit celle du login dans 'AvatarSelection' via le script 'AvatarChoice'
+- L’Avatar sera instancié sur la scène 'Demo'. 
+- Vous pouvez changer l'id de la scène qui suit celle du login via le script 'UIManager' sur le GameObject 'UI'.
+- Vous pouvez aussi choisir l'orientation de l'écran (dans le cas d'un build mobile) que vous souhaitez avoir sur votre scène.
 
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_sceneID.jpg)
+![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_loginSettings.jpg)
 
 ## Étape 4 : Lancez la scène
 
