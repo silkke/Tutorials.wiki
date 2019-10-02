@@ -16,9 +16,11 @@
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_build_settings.jpg)
 
-- The Avatar will be instantiated in 'Demo' scene. You can change the next scene id to load in 'AvatarSelection' - 'AvatarChoice' script. 
+- The Avatar will be instantiated in 'Demo' scene. 
+- You can change the next scene id to load in 'UI' - 'UIManager' script.
+- You can also choose the orientation of the screen (in the case of a mobile build) that you want to have on your scene.
 
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_sceneID.jpg)
+![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_loginSettings.jpg)
 
 ## Step 4 : Start scene
 
