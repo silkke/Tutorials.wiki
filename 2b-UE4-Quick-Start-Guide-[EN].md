@@ -6,6 +6,8 @@
 
 ## Requirements:
 
+* Unreal Engine **Silkke Connect** project: https://github.com/silkke/SilkkeConnectUE4
+
 * Unreal Engine 4 version: **4.25.1**
 
 * Check the presence of the following plugins (**Edit -> Plugins**):
@@ -36,6 +38,10 @@
 
 &emsp; **- iOS**
 
+You can actually merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your folder
+
+This project is using **'ThirdPerson'** UE4 animations.
+
 ## Step 1 : Use the SilkkeConnector_UE4
 
 To integrate the silkke connector into your project:
@@ -57,6 +63,8 @@ Put your application IDs in it (retrieve on **developer.silkke.net**)
 ## Step 2: Retrieve Avatars
 
 To be able to retrieve the Avatars, you will need to have the blueprint "**SilkkeAPI**" on your scene. This is the one that will allow you to do various operations with our API.
+
+All the process to instantiate Avatars are in the LevelBlueprint of Demo and Figuration scenes
 
 ### Through the login scene:
 
