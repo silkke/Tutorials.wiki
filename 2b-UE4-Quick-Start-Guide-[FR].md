@@ -71,7 +71,7 @@ Tous le processus d'instanciation des Avatars se fait dans les 'LevelBlueprints'
 Dans le “LevelBlueprint” de votre scène (exemple de la scène démo), dans ‘Event BeginPlay’, l’avatar présent dans la sauvegarde ‘AvatarList’ sera instancié.
 
 <p align="center">
-  <img width="1056" height="299" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png">
+  <img width="1056" height="299" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png">
 </p>
 
 <p align="center">
