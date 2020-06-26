@@ -14,7 +14,7 @@
 
 &emsp; &emsp; - [ControlRig](https://docs.unrealengine.com/en-US/Engine/Animation/ControlRig/index.html)
 
-&emsp; &emsp; - [SilkkePak](https://github.com/silkke/SilkkeConnectUE4) (Silkke plugin)
+&emsp; &emsp; - [PakUtilities](https://github.com/silkke/SilkkeConnectUE4) (Silkke plugin)
 
 &emsp; &emsp; - [Low Entry - Extended Standard Library](https://www.unrealengine.com/marketplace/en-US/slug/low-entry-extended-standard-library)
 
@@ -39,6 +39,8 @@
 &emsp; **- iOS**
 
 Vous pouvez actuellement 'merger' VOTRE projet dans celui-ci ou ce projet dans le votre en faisant un click droit + migrate sur l'un de vos dossier dans votre projet.
+
+Ce projet utilise les animations d'UE4 du template **'ThirdPerson'**
 
 ## Étape 1 : Utiliser le SilkkeConnector_UE4
 
