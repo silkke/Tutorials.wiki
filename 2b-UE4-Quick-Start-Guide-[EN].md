@@ -6,7 +6,7 @@
 
 ## Requirements:
 
-* Unreal Engine 4 minimum version: **4.22**
+* Unreal Engine 4 version: **4.25.1**
 
 * Check the presence of the following plugins (**Edit -> Plugins**):
 
