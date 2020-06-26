@@ -6,7 +6,9 @@
 
 ## Pré-requis:
 
-* Version minimum d'Unreal Engine 4 : **4.22**
+* Project **Silkke Connect**: https://github.com/silkke/SilkkeConnectUE4
+
+* Version minimum d'Unreal Engine 4 : **4.25.1**
 
 * Vérifier la présence des plugins suivants (**Edit -> Plugins**):
 
