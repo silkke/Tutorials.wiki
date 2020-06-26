@@ -45,13 +45,13 @@ To integrate the silkke connector into your project:
 Open the ‘_String Table_’ **AppConfigurationData**
 
 <p align="center">
-  <img width="574" height="203" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_2.png">
+  <img width="574" height="203" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_2.png">
 </p>
 
 Put your application IDs in it (retrieve on **developer.silkke.net**)
 
 <p align="center">
-  <img width="379" height="111" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_3.png">
+  <img width="379" height="111" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_3.png">
 </p>
 
 ## Step 2: Retrieve Avatars
@@ -60,14 +60,14 @@ To be able to retrieve the Avatars, you will need to have the blueprint "**Silkk
 
 ### Through the login scene:
 
-In the "LevelBlueprint" of your scene (example of the demo scene), in "Event BeginPlay", the Avatar present in the save "AvatarList" will be instantiated.
+In the "LevelBlueprint" of your scene (example of the demo scene), in "Event BeginPlay", the Avatar present in the save "SilkkeAvatar" will be instantiated. (previously selected one from Login page)
 
 <p align="center">
-  <img width="1056" height="299" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png">
+  <img width="1056" height="299" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png">
 </p>
 
 <p align="center">
-  <img width="211" height="203" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_5.png">
+  <img width="211" height="203" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_5.png">
 </p>
 
 To change the scene after the login scene, change the name of the level to be loaded in the "**AvatarPanel_W**" widget
@@ -76,14 +76,19 @@ To change the scene after the login scene, change the name of the level to be lo
 
 **- /!\ Do the tutorial on adding** [extras](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BEN%5D)
 
-To retrieve the list of extras on your account, you will need to retrieve the "**SilkkeAPI**" present on your scene and initialize it (**initSilkkeAPI **function).
+To retrieve the list of extras on your account, you will need to retrieve the "**SilkkeAPI**" present on your scene.
 
-You will need to call the function "**GetFigurantRequest**" of "**SilkkeAPI**" then bind the events "**OnAvatarLoaded**" or "**OnAllAvatarLoaded**" to retrieve the Avatars and instantiate them. (follow the example of the levelblueprint)
+The Avatars load is made in 2 times:
+1. Load your avatar or default one
+2. Load all other figurants
 
 <p align="center">
-  <img width="809" height="421" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_6.png">
+  <img width="809" height="421" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_7.png">
 </p>
 
-All Avatars will be instantiated and placed on the'Spawn' pass as a parameter OR on the 'spawns' specified in the '**avatarSpawn**' list. 
-The output list of the "**InstantiateAvatar**" function represents the Avatars instantiated on your scene and can therefore be modified. 
+<p align="center">
+  <img width="809" height="421" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_6.png">
+</p>
+
+All Avatars will be instantiated and placed on a random spawn point get by 'GetRandomSpawnPoint' function. (All 'PlayerStart' on scene)
 
