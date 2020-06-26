@@ -12,7 +12,7 @@
 
 &emsp; &emsp; - [ControlRig](https://docs.unrealengine.com/en-US/Engine/Animation/ControlRig/index.html)
 
-&emsp; &emsp; - [SilkkePak](https://github.com/silkke/SilkkeConnectUE4) (Silkke plugin)
+&emsp; &emsp; - [PakUtilities](https://github.com/silkke/SilkkeConnectUE4) (Silkke plugin)
 
 &emsp; &emsp; - [Low Entry - Extended Standard Library](https://www.unrealengine.com/marketplace/en-US/slug/low-entry-extended-standard-library)
 
@@ -21,7 +21,7 @@
 &emsp; &emsp; - [WebBrowser](https://docs.unrealengine.com/en-US/Engine/UMG/UserGuide/WidgetTypeReference/WebBrowser/index.html)
 
 ![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/plugin_0.jpg)
-![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/plugin_1.jpg)
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/plugin_1.jpg)
 ![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/plugin_2.jpg)
 ![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/plugin_3.jpg)
 ![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/plugin_4.jpg)
@@ -32,21 +32,14 @@
 
 &emsp; **- Windows**
 
+&emsp; **- Android**
+
+&emsp; **- iOS**
+
 ## Step 1 : Use the SilkkeConnector_UE4
 
 To integrate the silkke connector into your project:
 
-**A)**
-- Copy/paste the **SilkkeConnector/** folder into your **MyProject/Content/** folder.
-- Copy/paste the **SilkkePak/** folder into your **MyProject/Plugins/** folder (create it if it doesn't exist).
-
-**B)**
-- Restart your project, it will ask you to recompile SilkkePak, click 'yes'.
-
-<p align="center">
-  <img width="258" height="131" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_recompileSilkkePak.png">
-
-**C)**
 - Activate the 4 previous plugins: **ControlRig - Low Entry - Extended Standard Library - VaREST - WebBrowser**
 
 Open the ‘_String Table_’ **AppConfigurationData**
