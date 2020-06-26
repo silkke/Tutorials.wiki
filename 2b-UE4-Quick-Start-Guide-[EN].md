@@ -75,7 +75,7 @@ In the "LevelBlueprint" of your scene (example of the Demo scene), in "Event Beg
 </p>
 
 <p align="center">
-  <img width="211" height="203" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_5.png">
+  <img width="376" height="317" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_5.png">
 </p>
 
 To change the scene after the login scene, change the name of the level to be loaded in the "**AvatarPanel_W**" widget
