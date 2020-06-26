@@ -60,7 +60,7 @@ To be able to retrieve the Avatars, you will need to have the blueprint "**Silkk
 
 ### Through the login scene:
 
-In the "LevelBlueprint" of your scene (example of the demo scene), in "Event BeginPlay", the Avatar present in the save "SilkkeAvatar" will be instantiated. (previously selected one from Login page)
+In the "LevelBlueprint" of your scene (example of the Demo scene), in "Event BeginPlay", the Avatar present in the save "SilkkeAvatar" will be instantiated. (previously selected one from Login page)
 
 <p align="center">
   <img width="1056" height="299" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png">
@@ -77,6 +77,8 @@ To change the scene after the login scene, change the name of the level to be lo
 **- /!\ Do the tutorial on adding** [extras](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BEN%5D)
 
 To retrieve the list of extras on your account, you will need to retrieve the "**SilkkeAPI**" present on your scene.
+
+In the example scene 'Figuration' in the LevelBlueprint, you have all the things needed to get and instantiate extras avatars.
 
 The Avatars load is made in 2 times:
 1. Load your avatar or default one
