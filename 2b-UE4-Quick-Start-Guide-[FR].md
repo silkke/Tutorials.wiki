@@ -48,7 +48,7 @@ Pour intégrer le connecteur silkke dans votre projet:
 
 - Activer les 4 plugins précédents: **ControlRig - Low Entry - Extended Standard Library - VaREST - WebBrowser**
 
-- Ouvrir le blueprint **'SilkkeAPI'** se situant dans le dossier SilkkeConnector/Blueprints/ et y mettre votre **client_id** et le **client_secret_id** dans la fonction 'Init Silkke API'.
+- Ouvrir le blueprint **'SilkkeAPI'** se situant dans le dossier SilkkeConnector/Blueprints/ et y mettre votre **client_id** et le **client_secret_id** dans la fonction 'Init Silkke API'. [Récupérer ses identifiants](https://github.com/silkke/Tutorials/wiki/1-Developer-registration-%5BFR%5D)
 
 <p align="center">
   <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_init_SilkkeAPI.png">
