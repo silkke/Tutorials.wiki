@@ -48,16 +48,10 @@ Pour intégrer le connecteur silkke dans votre projet:
 
 - Activer les 4 plugins précédents: **ControlRig - Low Entry - Extended Standard Library - VaREST - WebBrowser**
 
-- Ouvrir la ‘_String Table_’ **AppConfigurationData**
+- Ouvrir le blueprint **'SilkkeAPI'** se situant dans le dossier SilkkeConnector/Blueprints/ et y mettre votre **client_id** et le **client_secret_id** dans la fonction 'Init Silkke API'.
 
 <p align="center">
-  <img width="574" height="203" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_2.png">
-</p>
-
-- Y mettre vos identifiants d’application (récupérés sur **developer.silkke.net**)
-
-<p align="center">
-  <img width="379" height="111" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_3.png">
+  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_init_SilkkeAPI.png">
 </p>
 
 ## Étape 2 : Récupérer les Avatars
