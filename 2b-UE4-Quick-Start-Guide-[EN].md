@@ -51,7 +51,7 @@ To integrate the silkke connector into your project:
 - Open the **'SilkkeAPI'** blueprint in SilkkeConnector/Blueprints/ and write your **client_id** and **client_secret_id** in the 'Init Silkke API' function.
 
 <p align="center">
-  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_SilkkeAPI_init.png">
+  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_init_SilkkeAPI.png">
 </p>
 
 ## Step 2: Retrieve Avatars
