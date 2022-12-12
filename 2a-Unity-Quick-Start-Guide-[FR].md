@@ -26,7 +26,7 @@
 
 ### 1 - Commencez depuis la scène **Login**
 
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_loginScene.jpg)
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke%20-%20unity%20-%20login%20page.jpg)
 
 - Si vous avez des Avatars, connectez-vous avec votre compte [silkke.net](https://silkke.net/login) (**pas votre compte développeur**) pour les utiliser.
 
