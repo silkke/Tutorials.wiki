@@ -34,15 +34,6 @@
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_defaultAvatar.jpg)
 
-### 2 - Commencez depuis la scène **Figuration**
-
-- Allez directement sur la scène 'Figuration'.
-- Le script d'intérêt ici est le 'FigurationInitializer'. (vous pouvez l'éditer comme bon vous semble)
-
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_figuration.jpg)
-
-- Si vous avez entré les ids de votre application et respecter le tutoriel de [Figuration](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BFR%5D), vous allez récupérer les Avatars disponible.
-
 Maintenant vous pouvez développer autour de l‘Avatar.
 
 ### - FIN -
