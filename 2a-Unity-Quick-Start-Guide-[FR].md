@@ -30,7 +30,7 @@
 
 - Si vous avez des Avatars, connectez-vous avec votre compte [silkke.net](https://silkke.net/login) (**pas votre compte développeur**) pour les utiliser.
 
-- Si vous n’avez pas d’Avatar, cliquez sur 'Offline' pour utiliser l'Avatar générique.
+- Si vous n’avez pas d’Avatar, cliquez sur **'Démonstration'** pour utiliser l'Avatar générique.
 
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/default_avatar_unity.png)
 
