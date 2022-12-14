@@ -17,6 +17,7 @@
 
 2b- [UE4 Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2b-UE4-Quick-Start-Guide-%5BFR%5D)
 
+[Avatar v1/v2](https://github.com/silkke/Tutorials/wiki/Avatar-v1-v2-%5BFR%5D)
 
 ## [EN]
 
