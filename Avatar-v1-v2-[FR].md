@@ -22,7 +22,7 @@
 
 #### Unity morph
 
-Tous les morph peuvent être trouver dans l'objet "Body" dans Unity, où se trouve le "SkinnedMeshRenderer".
+Tous les morphs peuvent être trouvés dans l'objet "Body" dans Unity, où se trouve le "SkinnedMeshRenderer".
 
 - Il y a **52 morph de visage** fait pour la face mocap
 - Il y a **38 morph correctifs** fait pour être utiliser en adéquation avec la rotation des bones
