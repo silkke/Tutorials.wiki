@@ -15,4 +15,4 @@
 
 2 - [UE Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2---UE-Quick-Start-Guide)
 
-Doc. [Avatar v1/v2](https://github.com/silkke/Tutorials/wiki/Avatar-v1-v2)
+Doc. - [Avatar v1/v2](https://github.com/silkke/Tutorials/wiki/Avatar-v1-v2)
