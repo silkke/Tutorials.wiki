@@ -32,7 +32,7 @@
 
 - Si vous n’avez pas d’Avatar, cliquez sur 'Offline' pour utiliser l'Avatar générique.
 
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_defaultAvatar.jpg)
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/default_avatar_unity.png)
 
 Maintenant vous pouvez développer autour de l‘Avatar.
 
