@@ -17,7 +17,7 @@
 #### Hands rig
 <img width="50%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/avatar_v1_v2/avatars_hands_rig.jpg">
 
-### C/ Avatar v2 morph
+## C/ Avatar v2 morph
 <img width="50%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/avatar_v1_v2/avatars_morph.jpg">
 
 #### Unity morph
