@@ -2,7 +2,7 @@
 
 <p align="center">
   <img width="20%" hspace="20" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo.png">
-  <img width="30%" hspace="80" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/silkke_logo_300dpi.png">
+  <img width="30%" hspace="60" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/silkke_logo_300dpi.png">
   <img width="30%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.png">
 </p>
 
