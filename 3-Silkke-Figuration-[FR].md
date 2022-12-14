@@ -1,6 +1,0 @@
-![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeFiguration/Silkke_Figuration_FR_0.jpg)
-![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeFiguration/Silkke_Figuration_FR_1.jpg)
-![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeFiguration/Silkke_Figuration_FR_2.jpg)
-![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeFiguration/Silkke_Figuration_FR_3.jpg)
-![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeFiguration/Silkke_Figuration_FR_4.jpg)
-![](http://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeFiguration/Silkke_Figuration_FR_5.jpg)
