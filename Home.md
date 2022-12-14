@@ -3,7 +3,7 @@
 <p align="center">
   <img width="20%" hspace="20" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo.png">
   <img width="30%" hspace="100" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/silkke_logo_300dpi.png">
-  <img width="25%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.png">
+  <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.png">
 </p>
 
 #### You are a developer and you want to use the silkke connect to integrate Avatars into your Unreal Engine or Unity applications?
