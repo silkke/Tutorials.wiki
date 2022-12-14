@@ -40,14 +40,24 @@ This is done simply by going to **Windows -> Package manager -> Packages: Unity 
 
 ### 1 - Start from **Login** scene
 
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_loginScene.jpg)
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke%20-%20unity%20-%20login%20page.jpg)
 
 - If you have Avatars, sign in with your [silkke.net](https://silkke.net/login) account ( **Not your developer account** ) to use them.
 
 - If you do not have Avatars. Click on 'Offline' to use the generic Avatar.
 
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_defaultAvatar.jpg)
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/default_avatar_unity.png)
 
-Now you can develop around the Avatar.
+## Initialization of the avatar
+
+- The avatar is instantiated when it's selected in the avatar selection scene, it will be deactivated and persistent (always present even when switching scene)
+- This avatar (GameObject) is recoverable via **Session.player_bundle.avatar**.
+- When you arrive on the "Demo" scene, the "Demo_GM" script on the "GameManager" object will:
+     - Activate the previously instantiated avatar
+     - Assign its spawn (location / rotation) if it is assigned to Demo_GM
+     - Assign the animator
+     - Set the avatar as the camera target point in the provided OrbitCamera script
+
+The avatar specific materials are in the **silkkeconnect/Resources/v2_2** folder. They are of course configurable as needed, especially the eyes.
 
 ### - END -
