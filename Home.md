@@ -1,14 +1,9 @@
 # Welcome to the silkke tutorials wiki!
 
-
 <p align="center">
-  <img width="256" height="256" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/silkke_logo_300dpi.png">
-</p>
-
-
-
-<p align="center">
-  <img src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_unity_ue4.png">
+  <img width="20%" hspace="20" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo.png">
+  <img width="30%" hspace="100" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/silkke_logo_300dpi.png">
+  <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.png">
 </p>
 
 ## [FR]
