@@ -1,5 +1,9 @@
 # silkke Connect - Quick Start Guide
 
+<p align="center">
+  <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.jpg">
+</p>
+
 ## Étape 0 : Pré-requis
 
 With the evolution of Unity, we now have 3 "modes" available:
