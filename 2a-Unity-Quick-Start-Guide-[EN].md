@@ -1,5 +1,19 @@
 # silkke Connect - Quick Start Guide
 
+## Étape 0 : Pré-requis
+
+With the evolution of Unity, we now have 3 "modes" available:
+* **Legacy** - Standard
+* **URP**    - Universal Render Pipeline (standalone / mobile / ...)
+* **HDRP**   - High Definition Render Pipeline (standalone / ...)
+
+
+For an optimal use of our avatars, it is recommended to use **URP**. In particular for the use of the eyes shader provided in the project.
+
+This is done simply by going to **Windows -> Package manager -> Packages: Unity Registry** and adding the desired module.
+* **Universal RP**
+* **High Definition RP**
+
 ##  Step 1 : Import the [.unitypackage](https://github.com/silkke/SilkkeConnectUnity3D) file into Unity
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_importPackage.jpg)
