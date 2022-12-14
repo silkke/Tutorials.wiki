@@ -1,7 +1,7 @@
 ## silkke connect - Quick Start Guide
 
 <p align="center">
-  <img width="256" height="256" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/ue4_logo.png">
+  <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo.png">
 </p>
 
 ## Requirements:
