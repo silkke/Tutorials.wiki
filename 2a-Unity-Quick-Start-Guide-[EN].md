@@ -34,15 +34,6 @@
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_defaultAvatar.jpg)
 
-### 2 - Start from **Figuration** scene
-
-- Go directly on the 'Figuration' scene
-- The interesting script here is the 'FigurationInitializer' (you can edit it as you want)
-
-![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_figuration.jpg)
-
-- If you have entered your application ids and respected the [Figuration](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BEN%5D) tutorial, you will get your available Avatars.
-
 Now you can develop around the Avatar.
 
 ### - END -
