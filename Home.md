@@ -9,10 +9,10 @@
 ### You are a developer and you want to use the silkke connect to integrate Avatars into your Unreal Engine 4 or Unity applications?
 ### All information about the connector and its use can be found here.
 
-1- [Developer registration](https://github.com/silkke/Tutorials/wiki/1-Developer-registration-%5BEN%5D)
+1- [Developer registration](https://github.com/silkke/Tutorials/wiki/1---Developer-registration)
 
-2a- [Unity Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2a-Unity-Quick-Start-Guide-%5BEN%5D)
+2 - [Unity Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2---Unity-Quick-Start-Guide)
 
-2b- [UE4 Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2b-UE4-Quick-Start-Guide-%5BEN%5D)
+2 - [UE Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2---UE-Quick-Start-Guide)
 
-Doc. [Avatar v1/v2](https://github.com/silkke/Tutorials/wiki/Avatar-v1-v2-%5BEN%5D)
+Doc. [Avatar v1/v2](https://github.com/silkke/Tutorials/wiki/Avatar-v1-v2)
