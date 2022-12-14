@@ -24,6 +24,9 @@
 
 All morph / shape key can be found on the "Body" object in Unity where the **"SkinnedMeshRenderer"** is.
 
+- There is **52 face morph** made on purpose for the mocap face.
+- There is **38 jcm morph** made to be use with body bones rotation to improve mesh deformation
+
 <p align="left">
 <img width="30%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/avatar_v1_v2/morph_body_01_unity.png">
 <img width="20%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/avatar_v1_v2/morph_body_02_unity.png">
