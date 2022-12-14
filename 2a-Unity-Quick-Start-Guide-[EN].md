@@ -44,7 +44,7 @@ This is done simply by going to **Windows -> Package manager -> Packages: Unity 
 
 - If you have Avatars, sign in with your [silkke.net](https://silkke.net/login) account ( **Not your developer account** ) to use them.
 
-- If you do not have Avatars. Click on 'Offline' to use the generic Avatar.
+- If you do not have Avatars. Click on **'Demonstration'** to use the generic Avatar.
 
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/default_avatar_unity.png)
 
