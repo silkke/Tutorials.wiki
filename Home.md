@@ -6,8 +6,6 @@
   <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.png">
 </p>
 
-## [EN]
-
 ### You are a developer and you want to use the silkke connect to integrate Avatars into your Unreal Engine 4 or Unity applications?
 ### All information about the connector and its use can be found here.
 
