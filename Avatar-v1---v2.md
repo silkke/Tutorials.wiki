@@ -44,10 +44,11 @@ You can use morph in different ways:
 - Create the animation with the **Windows -> Animation -> Animation** window
 - Put the animation in the animator controller
 
+<img width="70%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/avatar_v1_v2/animation_panel_unity.png">
+
 
 #### By script
 
 - You can call **GetComponent<SkinnedMeshRenderer>().SetBlendShapeWeight(int index, float value);** on the SkinnedMeshRenderer object. ("Body" the avatars)
    - index: morph index from the list
    - value: value of the morph [0:100]
-<img width="70%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/avatar_v1_v2/animation_panel_unity.png">
