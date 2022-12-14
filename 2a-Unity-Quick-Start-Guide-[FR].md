@@ -48,8 +48,6 @@ Cela se fait simplement en allant dans **Windows -> Package manager -> Packages:
 
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/default_avatar_unity.png)
 
-Maintenant vous pouvez développer autour de l‘Avatar.
-
 ## Initialisation de l'avatar
 
 - L'avatar est instancié lors de sa sélection dans la scène de sélection de l'avatar, il sera désactivé et mis en persistent (toujours présent même lors de switch de scène)
