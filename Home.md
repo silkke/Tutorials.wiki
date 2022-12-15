@@ -11,8 +11,8 @@
 
 1- [Developer registration](https://github.com/silkke/Tutorials/wiki/1---Developer-registration)
 
-2 - [Unity Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2---Unity-Quick-Start-Guide)
+2 - [Quick Start Guide Unity](https://github.com/silkke/Tutorials/wiki/Quick-Start-Guide-Unity)
 
-2 - [UE Quick Start Guide](https://github.com/silkke/Tutorials/wiki/2---UE-Quick-Start-Guide)
+2 - [Quick Start Guide UE](https://github.com/silkke/Tutorials/wiki/Quick-Start-Guide-UE)
 
 Doc. - [Avatar v1/v2](https://github.com/silkke/Tutorials/wiki/Avatar-v1-v2)
