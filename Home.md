@@ -1,9 +1,9 @@
 # Welcome to the silkke tutorials wiki!
 
 <p align="center">
-  <img width="15%" hspace="20" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo.png">
+  <img width="15%" hspace="20" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo_02.png">
   <img width="30%" hspace="60" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/silkke_logo_300dpi.png">
-  <img width="15%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.jpg">
+  <img width="15%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo_02.png">
 </p>
 
 You are a developer and you want to use the silkke connect to integrate Avatars into your Unreal Engine or Unity applications?
