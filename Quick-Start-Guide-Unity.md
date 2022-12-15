@@ -64,4 +64,14 @@ This is done simply by going to **Windows -> Package manager -> Packages: Unity 
 
 The avatar specific materials are in the **silkkeconnect/Resources/v2_2** folder. They are of course configurable as needed, especially the eyes.
 
-### - END -
+
+## Avatars v2 .fbx for testing
+[17882](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/Avatars_Unity/17882_model.fbx)
+
+[18321](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/Avatars_Unity/18321_model.fbx)
+
+[18394](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/Avatars_Unity/18394_model.fbx)
+
+- Import the .fbx into your project
+- Set his skeleton to "Humanoid"
+- Enjoy
