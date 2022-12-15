@@ -16,8 +16,6 @@
 
 &emsp; &emsp; - [PakUtilities](https://github.com/silkke/SilkkeConnectUE4) (Silkke plugin)
 
-&emsp; &emsp; - [Low Entry - Extended Standard Library](https://www.unrealengine.com/marketplace/en-US/slug/low-entry-extended-standard-library)
-
 &emsp; &emsp; - [VaREST](https://www.unrealengine.com/marketplace/en-US/slug/varest-plugin)
 
 &emsp; &emsp; - [WebBrowser](https://docs.unrealengine.com/en-US/Engine/UMG/UserGuide/WidgetTypeReference/WebBrowser/index.html)
