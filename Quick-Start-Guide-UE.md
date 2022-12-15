@@ -42,7 +42,7 @@ You can actually merge YOUR project to this one or merge THIS one to yours by ri
 
 This project is using **'ThirdPerson'** UE4 animations.
 
-## Step 1 : Use the SilkkeConnector_UE4
+## Step 1 : Use the silkkeconnect UE
 
 To integrate the silkke connector into your project:
 
