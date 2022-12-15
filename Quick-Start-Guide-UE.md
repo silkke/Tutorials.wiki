@@ -64,8 +64,8 @@ All the process to instantiate Avatars are in the LevelBlueprint of Demo and Fig
 
 In the "LevelBlueprint" of your scene (example of the Demo scene), in "Event BeginPlay", the Avatar present in the save "SilkkeAvatar" will be instantiated. (previously selected one from Login page)
 
-<a align="center" href="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" target="_blank">
-  <img src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" />
+<a href="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" target="_blank">
+  <img width="50%" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" />
 </a>
 
 <p align="center">
