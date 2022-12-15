@@ -1,7 +1,7 @@
 ## silkke connect - Quick Start Guide
 
 <p align="center">
-  <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo.jpg">
+  <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/unity_logo_02.png">
 </p>
 
 ## Step 0 : Pre-requisites
