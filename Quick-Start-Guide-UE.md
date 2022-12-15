@@ -65,34 +65,11 @@ All the process to instantiate Avatars are in the LevelBlueprint of Demo and Fig
 In the "LevelBlueprint" of your scene (example of the Demo scene), in "Event BeginPlay", the Avatar present in the save "SilkkeAvatar" will be instantiated. (previously selected one from Login page)
 
 <a href="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" target="_blank">
-  <img width="70%" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" />
+  <img align="center" width="60%" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" />
 </a>
 
-<p align="center">
-  <img width="376" height="317" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_5.png">
+<p align="left">
+  <img width="30%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_5.png">
 </p>
 
 To change the scene after the login scene, change the name of the level to be loaded in the "**AvatarPanel_W**" widget
-
-### Recover his extra characters:
-
-**- /!\ Do the tutorial on adding** [extras](https://github.com/silkke/Tutorials/wiki/3-Silkke-Figuration-%5BEN%5D)
-
-To retrieve the list of extras on your account, you will need to retrieve the "**SilkkeAPI**" present on your scene.
-
-In the example scene 'Figuration' in the LevelBlueprint, you have all the things needed to get and instantiate extras avatars.
-
-The Avatars load is made in 2 times:
-1. Load your avatar or default one
-2. Load all other figurants
-
-<p align="center">
-  <img width="809" height="421" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_7.png">
-</p>
-
-<p align="center">
-  <img width="809" height="421" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_6.png">
-</p>
-
-All Avatars will be instantiated and placed on a random spawn point get by 'GetRandomSpawnPoint' function. (All 'PlayerStart' on scene)
-
