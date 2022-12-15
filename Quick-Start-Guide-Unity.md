@@ -74,4 +74,5 @@ The avatar specific materials are in the **silkkeconnect/Resources/v2_2** folder
 
 - Import the .fbx into your project
 - Set his skeleton to "Humanoid"
-- Enjoy
+
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/generic_to_humanoid_unity.png)
