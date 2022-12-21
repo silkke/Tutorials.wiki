@@ -34,10 +34,10 @@ To integrate the silkke connector into your project:
 
 - Activate the 4 previous plugins: **ControlRig - SilkkeTools - VaREST - WebBrowser**
 
-- Open the **'SilkkeAPI'** blueprint in SilkkeConnector/Blueprints/ and write your **client_id** and **client_secret_id** in the 'Init Silkke API' function. ([Get your identifiants](https://github.com/silkke/Tutorials/wiki/1---Developer-registration-%5BEN%5D))
+- On "Login" scene, set the **client_id** and **secret_id** in the blueprint.
 
-<p align="center">
-  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_init_SilkkeAPI.png">
+<p align="left">
+  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/silkkeAPI_init.png">
 </p>
 
 ## Step 2: Retrieve Avatars
@@ -48,14 +48,6 @@ All the process to instantiate Avatars are in the LevelBlueprint of Demo and Fig
 
 ### Through the login scene:
 
-In the "LevelBlueprint" of your scene (example of the Demo scene), in "Event BeginPlay", the Avatar present in the save "SilkkeAvatar" will be instantiated. (previously selected one from Login page)
-
-<a href="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" target="_blank">
-  <img align="center" width="60%" src="https://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_4.png" />
-</a>
-
-<p align="left">
-  <img width="30%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE4/Quick_Start_Guide/image_5.png">
-</p>
-
-To change the scene after the login scene, change the name of the level to be loaded in the "**AvatarPanel_W**" widget
+- In the login scene, you will have to chose the avatar you want, it will be saved and initialized in the next scene "Demo"
+- The initialization will operate in the "Demo_Manager" Blueprint in the "Demo" scene.
+- The avatar will spawn on the "BP_Spawn" in scene
