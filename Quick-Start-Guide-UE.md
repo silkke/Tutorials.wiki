@@ -31,7 +31,7 @@ This project is using **'ThirdPerson'** UE4 animations.
 
 To integrate the silkke connector into your project:
 
-- Activate the 4 previous plugins: **ControlRig - Low Entry - Extended Standard Library - VaREST - WebBrowser**
+- Activate the 4 previous plugins: **ControlRig - SilkkeTools - VaREST - WebBrowser**
 
 - Open the **'SilkkeAPI'** blueprint in SilkkeConnector/Blueprints/ and write your **client_id** and **client_secret_id** in the 'Init Silkke API' function. ([Get your identifiants](https://github.com/silkke/Tutorials/wiki/1---Developer-registration-%5BEN%5D))
 
