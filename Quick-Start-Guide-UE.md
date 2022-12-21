@@ -42,10 +42,6 @@ To integrate the silkke connector into your project:
 
 ## Step 2: Retrieve Avatars
 
-To be able to retrieve the Avatars, you will need to have the blueprint "**SilkkeAPI**" on your scene. This is the one that will allow you to do various operations with our API.
-
-All the process to instantiate Avatars are in the LevelBlueprint of Demo and Figuration scenes
-
 ### Through the login scene:
 
 - In the login scene, you will have to chose the avatar you want, it will be saved and initialized in the next scene "Demo"
