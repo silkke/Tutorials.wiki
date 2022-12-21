@@ -23,10 +23,6 @@
 
 &emsp; **- Windows**
 
-&emsp; **- Android**
-
-&emsp; **- iOS**
-
 You can actually merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your folder
 
 This project is using **'ThirdPerson'** UE4 animations.
