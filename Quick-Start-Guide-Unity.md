@@ -8,7 +8,9 @@
 
 
 
-**A.** With the evolution of Unity, we now have 3 "modes" available:
+### A. Project render modes
+
+With the evolution of Unity, we now have 3 "modes" available:
 * **Legacy** - Standard
 * **URP**    - Universal Render Pipeline (standalone / mobile / ...)
 * **HDRP**   - High Definition Render Pipeline (standalone / ...)
@@ -20,11 +22,13 @@ This is done simply by going to **Windows -> Package manager -> Packages: Unity 
 * **High Definition RP**
 
 
-**B.** If you have a .NET error with the plugin _**WAK**_, go in your **Project Settings -> Player -> Api Compatibility Level -> .NET Framework**
+### B. .NET Error
+
+If you have a .NET error with the plugin _**WAK**_, go in your **Project Settings -> Player -> Api Compatibility Level -> .NET Framework**
 
 <img width="40%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/projectSettings_Player_NET_Framework.png">
 
-**C.**
+### C. Project Render Pipeline
 
 Set the project render pipeline settings in **Project Settings -> Graphics -> Scriptable Render Pipeline Settings -> Add our *Universal RP-High Quality* or create a new one.
 
