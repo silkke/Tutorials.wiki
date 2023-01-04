@@ -30,11 +30,11 @@ If you have a .NET error with the plugin _**WAK**_, go in your **Project Setting
 
 ### C. Project Render Pipeline
 
-Set the project render pipeline settings in **Project Settings -> Graphics -> Scriptable Render Pipeline Settings -> Add our *Universal RP-High Quality* or create a new one.
+Set the project render pipeline settings in **Project Settings -> Graphics -> Scriptable Render Pipeline Settings -> Add our "Universal RP-High Quality"** or create a new one.
 
 <img width="40%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/projectSettings_Graphics_RenderPipeline.png">
 
-Set the URP Global Settings if not assigned. Go in Project Settings -> Graphics/URP Global Settings -> Add our "UniversalRenderPipelineGlobaleSettings" or create a new one.
+Set the URP Global Settings if not assigned. Go in **Project Settings -> Graphics/URP Global Settings -> Add our "UniversalRenderPipelineGlobaleSettings"** or create a new one.
 
 <img width="40%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/projectSettings_Graphics_URP_RenderPipeline.png">
 
