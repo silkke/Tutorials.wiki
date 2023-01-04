@@ -47,7 +47,7 @@ Set the URP Global Settings if not assigned. Go in **Project Settings -> Graphic
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_appConfigFile_0.jpg)
 
-- You will find the client ID and secret ID of your application in your developer space (cf image 3)
+- You will find the client ID and secret ID of your application in your developer space
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_appConfigFile_1.jpg)
 
