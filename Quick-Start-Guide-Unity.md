@@ -83,7 +83,7 @@ Set the URP Global Settings if not assigned. Go in **Project Settings -> Graphic
      - Assign the animator
      - Set the avatar as the camera target point in the provided OrbitCamera script
 
-The avatar specific materials are in the **silkkeconnect/Resources/v2_2** folder. They are of course configurable as needed, especially the eyes.
+The avatar specific materials are in the **silkkeconnect/Resources/Avatars/Materials** folder. They are of course configurable as needed, especially the eyes.
 
 
 ## Avatars v2 .fbx for testing
