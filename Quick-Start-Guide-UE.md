@@ -6,7 +6,7 @@
 
 ## Requirements:
 
-* Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE.zip)
+* Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_2_3_UE.zip)
 
 * Unreal Engine minimum version: **5.0**
 
