@@ -24,7 +24,7 @@
 
 &emsp; **- Windows**
 
-You can merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your folder
+You can merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your 'Content/' folder
 
 This project is using **'ThirdPerson'** UE4 animations.
 
