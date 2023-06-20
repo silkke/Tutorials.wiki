@@ -86,11 +86,11 @@ Set the URP Global Settings if not assigned. Go in **Project Settings -> Graphic
 The avatar specific materials are in the **silkkeconnect/Resources/Avatars/Materials** folder. They are of course configurable as needed, especially the eyes.
 
 
-## Avatars v2 .fbx for testing
+## Avatars v2.3 .fbx for testing
 
-[18321](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/Avatars_Unity/18321_model.fbx)
+[17882](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/Avatars_Unity/17882_model.fbx)
 
-[18394](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/Avatars_Unity/18394_model.fbx)
+[19075](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/Avatars_Unity/19075_model.fbx)
 
 - Import the .fbx into your project
 - Set his skeleton to "Humanoid"
