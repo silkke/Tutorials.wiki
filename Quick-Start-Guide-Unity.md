@@ -39,7 +39,7 @@ Set the URP Global Settings if not assigned. Go in **Project Settings -> Graphic
 <img width="40%" src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/Quick_Start_Guide_Unity/projectSettings_Graphics_URP_RenderPipeline.png">
 
 
-##  Step 1 : Import the [.unitypackage](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect.unitypackage) file into Unity
+##  Step 1 : Import the [.unitypackage](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_2_3_Unity.zip) file into Unity
 
 ![](http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_importPackage.jpg)
 
