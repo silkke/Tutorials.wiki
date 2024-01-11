@@ -8,7 +8,7 @@
 
 * Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_2_3_UE.zip)
 
-* Unreal Engine minimum version: **5.2**
+* Unreal Engine minimum version: **5.3**
 
 * Check the presence of the following plugins (**Edit -> Plugins**):
 
