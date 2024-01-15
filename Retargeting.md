@@ -1,16 +1,16 @@
 ##   IK Rig and Retarget
 
-IK Rigs are the primary Assets you will be using when using the IK Rig system. Every differents skeletal meshes need it proper IK Rig to retarget Skeletal. 
+IK Rigs are setup in relation to each différents skeletal mesh source. Every differents skeletal meshes need IK Rig to retarget a skeletal to another. 
 
-- Silkke Baseproject contain an IK Rig target from our basemesh named "IK_Silkke" (path : Content/Silkke_Character/IK_Retarget). Into the same folder you have other IK Rig source ready to use : 
+* Silkke Baseproject contain an IK Rig target from our basemesh named "IK_Silkke" (path : Content/Silkke_Character/IK_Retarget). Into the same folder you have mutiple IK Rig source ready to use : 
  
-       - ActorCore skeletal source named "IK_ActorCore"
-       - Mixamo skeletal source named "IK_Mixamo"
-       - MetaHuman Skeletal source named "IK_Metahuman"
+> ActorCore skeletal source named "IK_ActorCore"
+> Mixamo skeletal source named "IK_Mixamo"
+> MetaHuman Skeletal source named "IK_Metahuman"
 
-note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)
+note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your proper IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)
 
-You also have into this folder an __IK Retargeter named "IK_Retargeter_Silkke" 
+You also have into this folder an IK Retargeter named "IK_Retargeter_Silkke" 
 
 
 
