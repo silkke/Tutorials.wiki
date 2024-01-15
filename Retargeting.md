@@ -1,4 +1,4 @@
-##   IK Rig and Retarget
+##  IK Rig and Retarget
 
 IK Rigs are setup in relation to each différents skeletal mesh source. Every differents skeletal meshes need IK Rig to retarget animation from a skeletal to another. 
 
@@ -19,7 +19,7 @@ Additionaly you have into this folder an IK Retargeter used to transfer animatio
 _> note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your proper IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)
 
 ***
-### STEP 1 : Import an animation 
+### STEP 1 : Import your animation 
 
 For this exemple we will import animation from Actorcore librairy : 
 
@@ -38,7 +38,8 @@ Open "IK_retargeter_Silkke" previously annonced and follow this steps :
 1. Into asset browser panel you can test all your imported animation into our basemesh and check if animations are safe or any problems
 > ![Capture d'écran 2024-01-15 154030](https://github.com/silkke/Tutorials/assets/35964662/e41a6acd-b02d-4b3b-b659-4901d87bcba0)
 
-### STEP 3 : Make your animation sequence 
+##  Sequence production
+
 
 
 
