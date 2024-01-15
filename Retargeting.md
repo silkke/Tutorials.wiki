@@ -28,16 +28,17 @@ For this exemple we will import animation from Actorcore librairy :
 > <img width="407" alt="Capture d'écran 2024-01-15 154030" src="https://github.com/silkke/Tutorials/assets/35964662/39906068-76f4-4641-9c10-4e6b77521b8d">
 
 ***
-### STEP 2 : Verify retargeting system 
+### STEP 2 : Set and verify your retargeting system 
 
-Open "IK_retargeter_Silkke" previously annonced and follow this 3 steps : 
+Open "IK_retargeter_Silkke" previously annonced and follow this steps : 
 
 1. Into the detail panel select the IK Rig source you need here is "IK_ActorCore" the Target source already need to be "IK_Silkke" 
 1. Change current retarget pose corresponding to the IK here is "Pose_ActorCore"
-1. Into chain mapping panel click on Auto-map chain and select "Map All(Exact)"
-> ![Capture d'écran 2024-01-15 154030](https://github.com/silkke/Tutorials/assets/35964662/98e89141-20cf-4207-a805-6da0fc52eb9f)
-
-
+1. Into chain mapping panel click on Auto-map chain and select "Map All(Exact)" and save you can previsualize all your imported 
+1. Into asset browser panel you can test all your imported animation into our basemesh and check if animations are safe or any problems
+> ![Capture d'écran 2024-01-15 154030](https://github.com/silkke/Tutorials/assets/35964662/e41a6acd-b02d-4b3b-b659-4901d87bcba0)
 
 ### STEP 3 : Make your animation sequence 
+
+
 
