@@ -19,15 +19,9 @@ Additionaly you have into this folder an IK Retargeter used to transfer animatio
 _> note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your proper IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)
 
 ***
-
 ### STEP 1 : Import an animation 
+
+
 ### STEP 2 : Verify retargeting system 
 ### STEP 3 : Make your animation sequence 
 
-
-
-Additionally, the IK Retargeting system can be used to transfer animations between characters of varying proportions, between IK rigs system
-
-- Silkke Baseproject contain an IK Retarget where you can set an IK Rig source (new IK rig created or one of existing list into base project) and an IK Rig target it sould be "IK_Silkke" to transfer animation into our Basemesh.
-
-##   Runtime Retarget 
