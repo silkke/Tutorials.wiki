@@ -31,7 +31,7 @@ For this exemple we will import animation from Actorcore librairy :
      * (1) Into the detail panel select the IK Rig source you need here is "IK_ActorCore" the Target source already need to be "IK_Silkke" 
      * (2) Change current retarget pose corresponding to the IK here is "Pose_ActorCore"
      * (3) Into chain mapping panel click on Auto-map chain and select "Map All(Exact)"
-![Capture d'écran 2024-01-15 154030](https://github.com/silkke/Tutorials/assets/35964662/98e89141-20cf-4207-a805-6da0fc52eb9f)
+> ![Capture d'écran 2024-01-15 154030](https://github.com/silkke/Tutorials/assets/35964662/98e89141-20cf-4207-a805-6da0fc52eb9f)
 
 
 ### STEP 2 : Verify retargeting system 
