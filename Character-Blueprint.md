@@ -1,6 +1,6 @@
 # Animation Blueprint
 
-Into Baseproject we have a character blueprint and two animations blueprint linked to silkke Basemesh and target digital human. 
+Into the Baseproject we have a character blueprint and two animations blueprint linked to silkke Basemesh and target digital human. 
 
 * Character blueprint named "BP_Model" contain our Basemesh linked to our target character and all assets package. This character blueprint can be called into a level sequence for exemple (path : Content/Silkke_Character)
 * animation blueprint named "AnimBP_BM_Classic" contain a "default slot" that operate our body animation system (path : Content/Silkke_Character/Animation)
