@@ -26,7 +26,12 @@ For this exemple we will import animation from Actorcore librairy :
 1. Download fbx animation in 30 or 60 fps from marketplace 
 2. Import your fbx animation into UE5 and select the the right skeleton (here we are "Motion-dummy_male.skeleton1" : Actorcore skeletal)
 > <img width="407" alt="Capture d'écran 2024-01-15 154030" src="https://github.com/silkke/Tutorials/assets/35964662/39906068-76f4-4641-9c10-4e6b77521b8d">
-3. Open "IK_retargeter_Silkke" previously annonced 
+3. Open "IK_retargeter_Silkke" previously annonced and follow this 3 steps : 
+
+     * (1) Into the detail panel select the IK Rig source you need here is "IK_ActorCore" the Target source already need to be "IK_Silkke" 
+     * (2) Change current retarget pose corresponding to the IK here is "Pose_ActorCore"
+     * (3) Into chain mapping panel click on Auto-map chain and select "Map All(Exact)"
+> ![Capture d'écran 2024-01-15 154030](https://github.com/silkke/Tutorials/assets/35964662/0898a5d7-c0b8-4825-a1f7-32984e79e523)
 
 
 
