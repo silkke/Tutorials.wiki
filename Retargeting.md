@@ -30,7 +30,7 @@ For this exemple we will import animation from Actorcore librairy :
 ***
 ### STEP 2 : Set and verify your retargeting system 
 
-Open "IK_retargeter_Silkke" previously annonced and follow this steps : 
+Open "IK_Retargeter_Silkke" previously annonced and follow this steps : 
 
 1. Into the detail panel select the IK Rig source you need here is "IK_ActorCore" the Target source already need to be "IK_Silkke" 
 1. Change current retarget pose corresponding to the IK here is "Pose_ActorCore"
