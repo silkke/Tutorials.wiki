@@ -3,9 +3,11 @@
 IK Rigs are setup in relation to each différents skeletal mesh source. Every differents skeletal meshes need IK Rig to retarget animation from a skeletal to another. 
 
 Silkke Baseproject contain an IK Rig target from our Basemesh (path : Content/Silkke_Character/IK_Retarget). 
+
      * Silkke skeletal target named "IK_Silkke"
 
 Into the same folder you have mutiple IK Rig source ready to use : 
+
      * ActorCore skeletal source named "IK_ActorCore"
      * Mixamo skeletal source named "IK_Mixamo"
      * MetaHuman Skeletal source named "IK_Metahuman"
