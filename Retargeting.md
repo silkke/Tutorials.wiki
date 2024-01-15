@@ -2,7 +2,8 @@
 
 IK Rigs are the primary Assets you will be using when using the IK Rig system. Every differents skeletal meshes need it proper IK Rig to retarget Skeletal. 
 
-- Silkke Baseproject contain an IK rig from multiple source 
+- Silkke Baseproject contain an IK rig from multiple source
+ 
        - Our Basemesh Skeletal named "IK_Silkke"
        - ActorCore Skeletal source named "IK_ActorCore"
        - Mixamo Skeletal source named "IK_Mixamo"
