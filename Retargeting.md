@@ -23,10 +23,10 @@ _> note : If you have your proper Skeletal animation source (like Motion capture
 
 For this exemple we will import animation from Actorcore librairy : 
 
-1. download fbx animation in 30 or 60 fps from marketplace 
-1. import into UE5 and select the the right skeleton (here we are "Motion-dummy_male.skeleton1" : Actorcore skeletal) 
-<img width="407" alt="Capture d'écran 2024-01-15 154030" src="https://github.com/silkke/Tutorials/assets/35964662/39906068-76f4-4641-9c10-4e6b77521b8d">
-1. 
+1. Download fbx animation in 30 or 60 fps from marketplace 
+1. Import your fbx animation into UE5 and select the the right skeleton (here we are "Motion-dummy_male.skeleton1" : Actorcore skeletal) > <img width="407" alt="Capture d'écran 2024-01-15 154030" src="https://github.com/silkke/Tutorials/assets/35964662/39906068-76f4-4641-9c10-4e6b77521b8d">
+1. Open "IK_retargeter_Silkke" previously annonced 
+
 
 
 ### STEP 2 : Verify retargeting system 
