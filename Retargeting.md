@@ -4,19 +4,23 @@ IK Rigs are setup in relation to each différents skeletal mesh source. Every di
 
 Silkke Baseproject contain an IK Rig target from our Basemesh (path : Content/Silkke_Character/IK_Retarget). 
 
-     * 
-***
-Silkke skeletal target named "IK_Silkke"
+     * Silkke IK skeletal target named "IK_Silkke"
 
 Into the same folder you have mutiple IK Rig source ready to use : 
 
-     * ActorCore skeletal source named "IK_ActorCore"
-     * Mixamo skeletal source named "IK_Mixamo"
-     * MetaHuman Skeletal source named "IK_Metahuman"
+     * ActorCore IK skeletal source named "IK_ActorCore"
+     * Mixamo IK skeletal source named "IK_Mixamo"
+     * MetaHuman IK skeletal source named "IK_Metahuman"
 
-_> note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your proper IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)_
+Additionaly you have into this folder an IK Retargeter used to transfer animations between characters of varying proportions, make the bridge between differents IK rigs
 
-: You also have into this folder an IK Retargeter named "IK_Retargeter_Silkke" 
+     * Silkke IK retargeter named "IK_retargeter_Silkke"
+
+_> note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your proper IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)
+
+***
+
+STEP 1 : 
 
 
 
