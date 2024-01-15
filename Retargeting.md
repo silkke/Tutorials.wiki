@@ -14,7 +14,7 @@ Into the same folder you have mutiple IK Rig source ready to use :
 
 _> note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your proper IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)_
 
-You also have into this folder an IK Retargeter named "IK_Retargeter_Silkke" 
+# You also have into this folder an IK Retargeter named "IK_Retargeter_Silkke" 
 
 
 
