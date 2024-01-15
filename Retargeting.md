@@ -4,7 +4,8 @@ IK Rigs are setup in relation to each différents skeletal mesh source. Every di
 
 Silkke Baseproject contain an IK Rig target from our Basemesh (path : Content/Silkke_Character/IK_Retarget). 
 
-     * Silkke skeletal target named "IK_Silkke"
+     * 
+***Silkke skeletal target named "IK_Silkke"
 
 Into the same folder you have mutiple IK Rig source ready to use : 
 
@@ -14,7 +15,7 @@ Into the same folder you have mutiple IK Rig source ready to use :
 
 _> note : If you have your proper Skeletal animation source (like Motion capture or other you need to make your proper IK Rig source cf : https://docs.unrealengine.com/5.0/en-US/ik-rig-in-unreal-engine/)_
 
-**STEP 1 ** : You also have into this folder an IK Retargeter named "IK_Retargeter_Silkke" 
+: You also have into this folder an IK Retargeter named "IK_Retargeter_Silkke" 
 
 
 
