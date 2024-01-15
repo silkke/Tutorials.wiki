@@ -20,7 +20,9 @@ _> note : If you have your proper Skeletal animation source (like Motion capture
 
 ***
 
-STEP 1 : 
+### STEP 1 : Import an animation 
+### STEP 2 : Verify retargeting system 
+### STEP 3 : Make your animation sequence 
 
 
 
