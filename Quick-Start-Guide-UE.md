@@ -22,14 +22,12 @@
 
 &emsp; **- Windows**
 
-You can merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your 'Content/' folder
+
 
 ## Step 1 : Use the silkkeconnect UE
 
-To integrate the silkke connector into your project:
-
 - Activate the 4 previous plugins: **ControlRig - SilkkeTools - VaREST - WebBrowser**
-
+- You can merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your 'Content/' folder
 - Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file
 
 <p align="left">
