@@ -24,7 +24,7 @@
 
 
 
-## Step 1 : Use the silkkeconnect UE
+## 1 : Use the silkkeconnect UE
 
 - Activate the 4 previous plugins: **ControlRig - SilkkeTools - VaREST - WebBrowser**
 - You can merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your 'Content/' folder
@@ -35,7 +35,7 @@
 </p>
 
 
-## Step 2: Retrieve Avatars
+## 2: Retrieve Avatars
 
 ### Through the login scene:
 
@@ -54,3 +54,10 @@ You can select between 3 modes on the "Demo_Manager" blueprint in scene.
 - NONE: nothing will happen on start.
 - LOGIN: this will spawn the login UI from where you can get avatars from user account.
 - FIGURATION: NOT AVAILABLE - this mode allows you to obtain all the avatars authorized on this application.
+
+## 3: How it work?
+
+When an avatar is selected, we load his .pak file.
+From this package, we load:
+- Skeletal Mesh
+- Body Texture
