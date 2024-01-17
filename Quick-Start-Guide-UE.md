@@ -45,3 +45,12 @@
 - type your email + password
 - select the avatar your want to use
 - this selected avatar will be load on existing **BP_Model_Dressed** in scene. 
+
+You can select between 3 modes on the "Demo_Manager" blueprint in scene.
+<p align="left">
+  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/connector_mode.png">
+</p>
+
+- NONE: nothing will happen on start.
+- LOGIN: this will spawn the login UI from where you can get avatars from user account.
+- FIGURATION: NOT AVAILABLE - this mode allows you to obtain all the avatars authorized on this application.
