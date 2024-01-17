@@ -43,7 +43,7 @@ Available platforms:
 - Start game
 - click on "Identification"
 - type your email + password
-- select the avatar your want to use
+- select the avatar you want to use
 - this selected avatar will be load on existing **BP_Model_Dressed** in scene. 
 
 You can select between 3 modes on the "Demo_Manager" blueprint in scene.
