@@ -33,7 +33,7 @@ To integrate the silkke connector into your project:
 - On "Login" scene, set the **client_id** and **secret_id** in the blueprint.
 
 <p align="left">
-  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/silkkeAPI_init.png">
+  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/silkkeAPI_file_config.png">
 </p>
 
 
