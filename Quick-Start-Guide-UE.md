@@ -21,10 +21,8 @@
 /!\ WARNING /!\ our avatars cannot be used via the editor
 
 Available platforms:
+
 &emsp; **- Windows**
-
-
-
 
 ## 1 : Use the silkkeconnect UE
 
