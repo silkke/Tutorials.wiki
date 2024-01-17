@@ -20,7 +20,7 @@
 
 /!\ WARNING /!\ our avatars cannot be used via the editor
 
-Our Avatars are actually available only on these platforms:
+Available platforms:
 &emsp; **- Windows**
 
 
