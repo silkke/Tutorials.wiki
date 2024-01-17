@@ -1,4 +1,4 @@
-# Welcome to the silkke tutorials wiki!
+# Hi, we are silkke - a digital human agency, giving voice to your virtual being.
 
 <p align="center">
   <img width="15%" hspace="20" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo_02.png">
