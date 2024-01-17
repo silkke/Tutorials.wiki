@@ -30,7 +30,7 @@ To integrate the silkke connector into your project:
 
 - Activate the 4 previous plugins: **ControlRig - SilkkeTools - VaREST - WebBrowser**
 
-- On "Login" scene, set the **client_id** and **secret_id** in the blueprint.
+- Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file
 
 <p align="left">
   <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/silkkeAPI_file_configuration.png">
