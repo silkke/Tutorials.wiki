@@ -69,3 +69,7 @@ With these assets, we initialize the BP_Model_Dressed in scene. All the necessar
 
 To build your project on windows platform:
  - Click on "Platforms" -> "Windows" -> "Package Project"
+
+<p align="left">
+  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/build_project.png">
+</p>
