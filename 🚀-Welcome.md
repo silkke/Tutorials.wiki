@@ -1,9 +1,7 @@
 **Hi, we are silkke - a digital human agency, giving voice to your virtual being.**
 
 <p align="center">
-<img width="15%" hspace="20" src=![ACESCGRender_Gimic 0083](https://github.com/silkke/Tutorials/assets/35964662/edec9f33-cadf-4d4a-abd4-6369cf105991)
-
-
+<img width="15%" hspace="20" src=![ACESCGRender_Gimic 0083](https://github.com/silkke/Tutorials/assets/35964662/edec9f33-cadf-4d4a-abd4-6369cf105991)>
 </p>
 
 
