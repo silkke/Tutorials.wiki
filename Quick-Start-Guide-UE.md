@@ -41,6 +41,9 @@ To integrate the silkke connector into your project:
 
 ### Through the login scene:
 
-- In the login scene, you will have to chose the avatar you want, it will be saved and initialized in the next scene "Demo"
-- The initialization will operate in the "Demo_Manager" Blueprint in the "Demo" scene.
-- The avatar will spawn on the "BP_Spawn" in scene
+- Open the map "Silkke_LookDev_Dressed"
+- Start game
+- click on "Identification"
+- type your email + password
+- select the avatar your want to use
+- this selected avatar will be load on existing **BP_Model_Dressed** in scene. 
