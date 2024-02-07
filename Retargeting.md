@@ -38,7 +38,7 @@ Open "IK_Retargeter_Silkke" previously annonced and follow this steps :
 1. Into asset browser panel you can test all your imported animation into our basemesh and check if animations are safe or any problems
 > ![Capture d'écran 2024-01-15 154030](https://github.com/silkke/Tutorials/assets/35964662/e41a6acd-b02d-4b3b-b659-4901d87bcba0)
 
-
+If you want to fix with detail the foot ik planting : https://docs.unrealengine.com/5.1/en-US/fix-foot-sliding-with-ik-retargeter-in-unreal-engine/
 
 
 
