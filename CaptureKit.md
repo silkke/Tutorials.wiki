@@ -18,3 +18,6 @@ Once the capture is complete, you will be asked to send us the photos in a zip f
 Attached, you will find the PDF containing the explanatory boards that make up the CaptureKit, as well as the various QR codes that we can provide. Only the choice of QR codes and their placement will need to be defined in our discussions, depending on your device.
 
 For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital humans.
+
+[Capture_Kit.pdf](https://github.com/user-attachments/files/16247165/Capture_Kit.pdf)
+
