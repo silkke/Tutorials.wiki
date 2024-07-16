@@ -19,5 +19,5 @@ Attached, you will find the PDF containing the explanatory boards that make up t
 
 For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital humans.
 
-[Capture_Kit.pdf](https://github.com/user-attachments/files/16247165/Capture_Kit.pdf)
 
+[Capture_Kit.pdf](https://github.com/user-attachments/files/16247310/Capture_Kit.pdf)
