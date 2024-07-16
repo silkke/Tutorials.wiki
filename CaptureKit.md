@@ -11,6 +11,6 @@ Silkke offers the CaptureKit, a universal compatibility kit designed to enable y
 - Comprehensive Documentation: Provides full-scale plans and clear instructions for setup, facilitating installation and use without the need for specialized training.
 
 ## Send Us the Necessary Information: 
-- Once the capture is complete, you will be asked to send us the photos in a zip file, along with specific information for each model session. This data will allow us to initiate the avatar creation process.
+- Once the capture is complete, you will be asked to send us the photos in a zip file, along with specific information for each model session. This data will allow us to initiate the digital human creation process.
 
-For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital avatars.
+For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital humans.
