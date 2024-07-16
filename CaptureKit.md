@@ -15,7 +15,7 @@ If you are interested in our CaptureKit, please contact us to receive it. We wil
 ### Send Us Information : 
 Once the capture is complete, you will be asked to send us the photos in a zip file, along with specific information for each model session. This data will allow us to initiate the digital human creation process.
 
-Attached, you will find the PDF containing the explanatory boards that make up the CaptureKit, as well as the various QR codes that we can provide. Only the choice of QR codes and their placement will need to be defined in our discussions, depending on your device.
+You will find attached a PDF with explanatory boards detailing the steps and content of the CaptureKit, as well as the various QR codes that we can provide. The only decisions to be made during our discussions will be the choice of QR codes and their positioning, depending on your device.
 
 For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital humans.
 
