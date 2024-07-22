@@ -18,8 +18,11 @@ Once the capture is complete, you will be asked to send us the photos in a zip f
 Below are the additional steps to complete the process:
 
 1- Put all the photos in png format into a zip file.
+
 2- Add a json file in the zip indicating the subject's email (the json can be edited with any text editing software, such as Windows "Notepad").
+
 3- Upload the zip file to the FTP server provided by Silkke (e.g., using FileZilla or another FTP software).
+
 4- The subject will receive an email with a link allowing them to create their Silkke account if it does not already exist and will be able to access their avatar.
 
 You will find attached a PDF with explanatory boards detailing the steps and content of the CaptureKit, as well as the various QR codes that we can provide. The only decisions to be made during our discussions will be the choice of QR codes and their positioning, depending on your device.
