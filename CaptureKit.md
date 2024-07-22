@@ -21,7 +21,7 @@ Below are the additional steps to complete the process:
 
 2.Add a json file in the zip indicating the subject's email (the json can be edited with any text editing software, such as Windows "Notepad").
 
-3.Upload the zip file to the FTP server provided by Silkke (e.g., using FileZilla or another FTP software).
+3.Upload the zip file to the FTP server provided by Silkke (e.g., using FileZilla or another FTP software link here : https://filezilla-project.org/.
 
 4.The subject will receive an email with a link allowing them to create their Silkke account if it does not already exist and will be able to access their avatar.
 
