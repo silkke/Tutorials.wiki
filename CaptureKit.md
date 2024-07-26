@@ -8,7 +8,7 @@ Silkke offers the CaptureKit, a universal compatibility kit designed to enable y
 If you are interested in our CaptureKit, please contact us to receive it at dev@silkke.com. We will provide you with all the necessary instructions to get started.
 
 ### 2/ Set Up the Kit
-- Practical and Quick: The CaptureKit is designed to be simple and quick to set up, allowing for effective integration with your existing equipment.
+- Kit guide: [Capture_Kit.pdf](https://github.com/user-attachments/files/16247310/Capture_Kit.pdf)
 - Guides and Markers: Includes elements to ensure proper positioning and calibration of subjects, as well as tools for color balance to guarantee high-quality captures.
 - Comprehensive Documentation: Provides full-scale plans and clear instructions for setup, facilitating installation and use without the need for specialized training.
 
@@ -26,6 +26,3 @@ their avatar.
 You will find attached a PDF with explanatory boards detailing the steps and content of the CaptureKit, as well as the various QR codes that we can provide. The only decisions to be made during our discussions will be the choice of QR codes and their positioning, depending on your device.
 
 For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital humans.
-
-
-[Capture_Kit.pdf](https://github.com/user-attachments/files/16247310/Capture_Kit.pdf)
