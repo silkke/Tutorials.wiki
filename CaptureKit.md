@@ -1,11 +1,11 @@
 # Introduction to the CaptureKit for Photo Capture Devices
 
-Silkke offers the CaptureKit, a universal compatibility kit designed to enable your photo capture devices to fully exploit their potential by providing your clients with a digital human creation service through our advanced process.
+Silkke offers the CaptureKit, a universal compatibility kit designed to enable your photo capture devices to fully exploit their potential by providing your clients with a digital human service through our automated process.
 
 ## Steps to Use the CaptureKit
 
 ### Contact Us to Receive the Kit
-If you are interested in our CaptureKit, please contact us to receive it. We will provide you with all the necessary instructions to get started at dev@silkke.com.
+If you are interested in our CaptureKit, please contact us to receive it at dev@silkke.com. We will provide you with all the necessary instructions to get started.
 
 ### Set Up the Kit
 - Practical and Quick: The CaptureKit is designed to be simple and quick to set up, allowing for effective integration with your existing equipment.
