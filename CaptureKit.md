@@ -1,4 +1,4 @@
-# Introduction to the CaptureKit for Photo Capture Devices
+# CaptureKit to automate photo capture devices for Digital Human creation.
 
 Silkke offers the CaptureKit, a universal compatibility kit designed to enable your photo capture devices to fully exploit their potential by providing your clients with a digital human service through our automated process.
 
