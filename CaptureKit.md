@@ -1,6 +1,6 @@
 # CaptureKit to automate photo capture devices for Digital Human creation.
 
-Silkke offers the CaptureKit, a universal compatibility kit designed to enable your photo capture devices to fully exploit their potential by providing your clients with a digital human service through our automated process.
+Silkke offers the CaptureKit, a universal compatibility kit designed to enable your photo capture devices to fully exploit their potential by providing your clients with a digital human service through our automated process. For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital humans.
 
 ## Steps by step
 
@@ -21,7 +21,3 @@ Below are the additional steps to complete the process:
 - Upload the zip file to the FTP server provided by Silkke (e.g., using FileZilla or another FTP software link here : https://filezilla-project.org/.
 - The subject will receive an email with a link allowing them to create their Silkke account if it does not already exist and will be able to access 
 their avatar.
-
-You will find attached a PDF with explanatory boards detailing the steps and content of the CaptureKit, as well as the various QR codes that we can provide. The only decisions to be made during our discussions will be the choice of QR codes and their positioning, depending on your device.
-
-For any questions or to obtain your CaptureKit, please contact us. We are here to assist you at every step of the process and ensure the highest quality for your digital humans.
