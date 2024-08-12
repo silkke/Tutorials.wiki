@@ -28,7 +28,7 @@ Available platforms:
 
 - Activate the 4 previous plugins: **ControlRig - SilkkeTools - VaREST - WebBrowser**
 - You can merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your 'Content/' folder
-- Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file
+- Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file (you can copy it from your developper application registration on silkke.net)
 
 <p align="left">
   <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/silkkeAPI_file_configuration.png">
