@@ -57,3 +57,8 @@ The only way to get a digital human into your project is by logging in with a Si
 - To preview the scene, you can connect with DevPartners@silkke.com / MP: Devpartners.
 
 ![Group 183](https://github.com/user-attachments/assets/f7c3c6c2-8b30-41bc-a72b-d60489cf9926)
+
+- You can now test your application with a digital human made by Silkke.
+
+
+![image 14](https://github.com/user-attachments/assets/85ca0323-d725-4a4f-9922-e4750cfbecea)
