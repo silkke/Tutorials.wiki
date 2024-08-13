@@ -64,8 +64,7 @@ You can select between 3 modes on the "Demo_Manager" blueprint in scene.
 
 ## 3: How it work?
 
-<img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/silkkecocnnect_how.jpg" width=50% height=50%>
-
+![alt](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/silkkecocnnect_how.jpg){: width="50%"}
 
 When an avatar is selected, we load his .pak file.
 From this package, we load:
