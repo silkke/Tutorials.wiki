@@ -9,7 +9,7 @@ You will have this new application added to "application" with details.
 
 ## Requirements:
 
-* Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
+* Our Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
 * Unreal Engine minimum version: **5.3**
 
