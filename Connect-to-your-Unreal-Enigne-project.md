@@ -1,8 +1,8 @@
 ##   Reference your application.
 
-- Go to [developer.silkke.net](https://developer.silkke.net).
+- Go to [developer.silkke.net](https://developer.silkke.net) and create an account if you need one.
 
-Click on button : “Create an application” and create an account if you need one.
+Click on button : “Create an application”
 
 <p align="center">
   <img src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_createApp_EN.png">
