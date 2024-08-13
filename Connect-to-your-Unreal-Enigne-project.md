@@ -5,7 +5,7 @@
 
 You will have this new application added to "application" with details.
 
-##   Setup silkke connect to your account.
+##   Setup your account to silkke connect.
 
 1 : Download our [Unreal Engine 5 project](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
