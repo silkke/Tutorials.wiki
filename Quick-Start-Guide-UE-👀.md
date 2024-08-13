@@ -18,6 +18,10 @@
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/ue_plugin_WebBrowser.jpg)
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/plugin_5.png)
 
+* Also, in your project settings, check if the parameter "use IoStore" is set to True. (By Default, it set to True)
+
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/use_iostore.png)
+
 /!\ WARNING /!\ our avatars cannot be used via the editor
 
 Available platforms:
