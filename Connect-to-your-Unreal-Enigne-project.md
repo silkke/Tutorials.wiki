@@ -13,11 +13,12 @@ You will have this new application added to "application" with details.
 
 ![Group 6](https://github.com/user-attachments/assets/5bbe460b-5b18-4128-90f5-b8c0a09e1565)
 
+![Group 5](https://github.com/user-attachments/assets/bd67ac59-f333-496f-9c59-5a3650c801a7)
+
 3 : Go to "Content/Silkke/silkkeconnect", open "ST_App_IDs"
 
 ![Group 4](https://github.com/user-attachments/assets/89766c5a-db55-4d37-bc4c-fa3d76c9aaa6)
 
-![Group 5](https://github.com/user-attachments/assets/bd67ac59-f333-496f-9c59-5a3650c801a7)
 
 
 * The basemesh and also some avatars are available for testing.
