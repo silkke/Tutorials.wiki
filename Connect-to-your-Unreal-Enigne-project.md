@@ -5,8 +5,6 @@
 
 You will have this new application added to "application" with details.
 
-## Set your UE project.
-
 ### Requirements
 
 
