@@ -7,10 +7,6 @@ You will have this new application added to "application" with details.
 
 # Link your application to silkke connect.
 
-<p align="center">
-  <img width="20%" src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/ue5_logo_02.png">
-</p>
-
 ## Requirements:
 
 * Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
