@@ -26,14 +26,13 @@ You will have this new application added to "application" with details.
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/ue_plugin_WebBrowser.jpg)
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/plugin_5.png)
 
-* Download our UE project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
+### Setup your project.
 
 
+## 1 : Download our UE project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
-/!\ WARNING /!\ our avatars cannot be used via the editor
 
-
-## 1 : Use the silkkeconnect UE
+## 2 : Use the silkkeconnect UE
 
 - Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file (you can copy it from your developper application registration on silkke.net)
 
