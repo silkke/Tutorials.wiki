@@ -30,8 +30,6 @@ Available platforms:
 
 ## 1 : Use the silkkeconnect UE
 
-- Activate the 4 previous plugins: **ControlRig - SilkkeTools - VaREST - WebBrowser**
-- You can merge YOUR project to this one or merge THIS one to yours by right click + migrate on one of your 'Content/' folder
 - Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file (you can copy it from your developper application registration on silkke.net)
 
 <p align="left">
