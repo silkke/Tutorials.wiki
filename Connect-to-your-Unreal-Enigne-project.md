@@ -1,4 +1,4 @@
-##   Reference your application on [developer.silkke.net](https://developer.silkke.net)
+##   Reference your application.
 
 - Go to [developer.silkke.net](https://developer.silkke.net).
 
