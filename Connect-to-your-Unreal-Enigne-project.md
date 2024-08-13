@@ -5,12 +5,27 @@
 
 You will have this new application added to "application" with details.
 
+##   Setup silkke connect to your account.
+
+1 : Download our UE project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
+
+2 : Go to "Content/Silkke/silkkeconnect", open "ST_App_IDs"
+
+![Group 4](https://github.com/user-attachments/assets/89766c5a-db55-4d37-bc4c-fa3d76c9aaa6)
+
+- Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file (you can copy it from your developper application registration on silkke.net)
+
+* The basemesh and also some avatars are available for testing.
+
+
+
+
 ##   Setup your UE project.
 
 ### Requirements
 
 
-- Available platforms: **- Windows**
+- Available platforms: ** Windows**
 
 - Unreal Engine minimum version: **5.3**
 
@@ -26,32 +41,8 @@ You will have this new application added to "application" with details.
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/ue_plugin_WebBrowser.jpg)
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/plugin_5.png)
 
-### Setup your project.
 
 
-## 1 : Download our UE project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
-
-
-## 2 : Use the silkkeconnect UE
-
-- Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file (you can copy it from your developper application registration on silkke.net)
-
-<p align="left">
-  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/silkkeAPI_file_configuration.png">
-</p>
-
-* The basemesh and also some avatars are available for testing.
-
-![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/avatars_available.png)
-
-
-- NONE: nothing will happen on start.
-- LOGIN: this will spawn the login UI from where you can get avatars from user account.
-- FIGURATION: NOT AVAILABLE - this mode allows you to obtain all the avatars authorized on this application.
-
-## 2: How it work?
-
-<img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/silkkecocnnect_how.jpg" width=80% height=80%>
 
 ## 3: Build your project
 
