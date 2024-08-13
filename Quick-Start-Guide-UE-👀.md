@@ -76,6 +76,8 @@ With these assets, we initialize the BP_Model_Dressed in scene. All the necessar
 - **Demo_Manager** -> Load and Spawn Avatar
 - **Silkke API** -> Set BP Model By ST Avatar
 
+## 4: Build your project
+
 To build your project on windows platform:
  - Click on "Platforms" -> "Windows" -> "Package Project"
 
