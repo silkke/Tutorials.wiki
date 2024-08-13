@@ -11,12 +11,13 @@ You will have this new application added to "application" with details.
 
 2 : From your account on [developer.silkke.net](https://developer.silkke.net), copy the **client_id** and **secret_id**.
 
-![Group 182](https://github.com/user-attachments/assets/be1b24e3-2d6c-4d30-a06b-ac897b91760b)
+![Group 182 (1)](https://github.com/user-attachments/assets/4f2d3224-215a-465e-becb-da5e4e8331bd)
 
 3 : Go to "Content/Silkke/silkkeconnect", open "ST_App_IDs", paste the **client_id** and **secret_id**.
 
 ![Group 4](https://github.com/user-attachments/assets/89766c5a-db55-4d37-bc4c-fa3d76c9aaa6)
 
+4 : Migrate the "silkke" folder into your project.
 
 
 ##   Setup your UE project.
