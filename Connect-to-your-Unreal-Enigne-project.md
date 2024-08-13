@@ -5,11 +5,6 @@
 
 You will have this new application added to "application" with details.
 
-
-<p align="center">
-  <img src="http://s3-eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUnity/silkke_net_createApp_EN.png">
-</p>
-
 * Fill out at least the required fields of the form:
      * Application name
      * Category
