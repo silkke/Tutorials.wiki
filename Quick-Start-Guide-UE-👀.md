@@ -66,16 +66,6 @@ You can select between 3 modes on the "Demo_Manager" blueprint in scene.
 
 <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/silkkecocnnect_how.jpg" width=80% height=80%>
 
-When an avatar is selected, we load his .pak file.
-From this package, we load:
-- Skeletal Mesh
-- Body Texture
-- Face Texture
-
-With these assets, we initialize the BP_Model_Dressed in scene. All the necessary functions can be found in:
-- **Demo_Manager** -> Load and Spawn Avatar
-- **Silkke API** -> Set BP Model By ST Avatar
-
 ## 4: Build your project
 
 To build your project on windows platform:
