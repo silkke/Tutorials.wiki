@@ -5,7 +5,7 @@
 
 You will have this new application added to "application" with details.
 
-### Requirements
+## Requirements
 
 
 - Available platforms: **- Windows**
