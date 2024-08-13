@@ -40,31 +40,16 @@ Available platforms:
 
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/avatars_available.png)
 
-## 2: Retrieve Avatars
-
-### Through the login scene:
-
-- Open the map "Silkke_LookDev_Dressed"
-- Start game
-- click on "Identification"
-- type your email + password
-- select the avatar you want to use
-- this selected avatar will be load on existing **BP_Model_Dressed** in scene. 
-
-You can select between 3 modes on the "Demo_Manager" blueprint in scene.
-<p align="left">
-  <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/connector_mode.png">
-</p>
 
 - NONE: nothing will happen on start.
 - LOGIN: this will spawn the login UI from where you can get avatars from user account.
 - FIGURATION: NOT AVAILABLE - this mode allows you to obtain all the avatars authorized on this application.
 
-## 3: How it work?
+## 2: How it work?
 
 <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/silkkecocnnect_how.jpg" width=80% height=80%>
 
-## 4: Build your project
+## 3: Build your project
 
 To build your project on windows platform:
  - Click on "Platforms" -> "Windows" -> "Package Project"
