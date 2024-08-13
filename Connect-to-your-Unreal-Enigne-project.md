@@ -5,9 +5,9 @@
 
 You will have this new application added to "application" with details.
 
-## Link your application to silkke connect.
+## Set your UE project.
 
-### Requirements on your UE project
+### Requirements
 
 
 - Available platforms: **- Windows**
