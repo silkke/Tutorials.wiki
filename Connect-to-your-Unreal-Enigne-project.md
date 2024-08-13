@@ -5,7 +5,7 @@
 
 You will have this new application added to "application" with details.
 
-# Link your application to silkke connect.
+## Link your application to silkke connect.
 
 ## Requirements
 
