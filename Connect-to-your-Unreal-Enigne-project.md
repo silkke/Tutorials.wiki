@@ -53,3 +53,7 @@ The only way to get a digital human into your project is to login from a silkke 
 <p align="left">
   <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/build_project.png">
 </p>
+
+- To preview scene you can connect with DevPartners@silkke.com / MP : Devpartners.
+
+![Group 183](https://github.com/user-attachments/assets/f7c3c6c2-8b30-41bc-a72b-d60489cf9926)
