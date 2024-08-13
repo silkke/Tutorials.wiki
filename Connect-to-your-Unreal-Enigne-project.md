@@ -5,12 +5,6 @@
 
 You will have this new application added to "application" with details.
 
-## Tutorials
-
-* [UNREAL ENGINE](https://github.com/silkke/Tutorials/wiki/Quick-Start-Guide-UE-%F0%9F%91%80)
-
-
-
 # silkke connect - Quick Start Guide
 
 <p align="center">
