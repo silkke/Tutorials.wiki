@@ -7,13 +7,18 @@ You will have this new application added to "application" with details.
 
 ## Link your application to silkke connect.
 
-## Requirements
+### Requirements
 
-* Our Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
-* Unreal Engine minimum version: **5.3**
+- Available platforms: **- Windows**
 
-* Check the presence of the following plugins (**Edit -> Plugins**):
+- Unreal Engine minimum version: **5.3**
+
+- "use IoStore" enable.
+
+![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/use_iostore.png)
+
+- Plugins to enable (**Edit menu -> Plugins**):
 
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/ue_plugin_ControlRig.jpg)
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/ue_plugin_PakLoading.jpg)
@@ -21,15 +26,12 @@ You will have this new application added to "application" with details.
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/ue_plugin_WebBrowser.jpg)
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/plugin_5.png)
 
-* Also, in your project settings, check if the parameter "use IoStore" is set to True. (By Default, it set to True)
+* Download our UE project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
-![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/use_iostore.png)
+
 
 /!\ WARNING /!\ our avatars cannot be used via the editor
 
-Available platforms:
-
-&emsp; **- Windows**
 
 ## 1 : Use the silkkeconnect UE
 
