@@ -9,11 +9,16 @@ You will have this new application added to "application" with details.
 
 1 : Download our UE project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
-2 : Go to "Content/Silkke/silkkeconnect", open "ST_App_IDs"
+2 : From your account on [developer.silkke.net](https://developer.silkke.net), copy the **client_id** and **secret_id**.
+
+![Group 6](https://github.com/user-attachments/assets/5bbe460b-5b18-4128-90f5-b8c0a09e1565)
+
+3 : Go to "Content/Silkke/silkkeconnect", open "ST_App_IDs"
 
 ![Group 4](https://github.com/user-attachments/assets/89766c5a-db55-4d37-bc4c-fa3d76c9aaa6)
 
-- Set your **client_id** and **secret_id** in /Game/Silkke/silkkeconnect/ST_App_IDs file (you can copy it from your developper application registration on silkke.net)
+![Group 5](https://github.com/user-attachments/assets/bd67ac59-f333-496f-9c59-5a3650c801a7)
+
 
 * The basemesh and also some avatars are available for testing.
 
