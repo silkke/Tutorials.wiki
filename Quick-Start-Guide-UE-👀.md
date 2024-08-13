@@ -39,6 +39,7 @@ Available platforms:
 </p>
 
 * The basemesh and also some avatars are available for testing.
+
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/avatars_available.png)
 
 ## 2: Retrieve Avatars
