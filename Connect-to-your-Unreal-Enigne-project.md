@@ -7,20 +7,15 @@ You will have this new application added to "application" with details.
 
 ##   Setup silkke connect to your account.
 
-1 : Download our UE project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
+1 : Download our [Unreal Engine 5 project](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
 2 : From your account on [developer.silkke.net](https://developer.silkke.net), copy the **client_id** and **secret_id**.
 
-![Group 6](https://github.com/user-attachments/assets/5bbe460b-5b18-4128-90f5-b8c0a09e1565)
+![Group 182](https://github.com/user-attachments/assets/be1b24e3-2d6c-4d30-a06b-ac897b91760b)
 
-3 : Go to "Content/Silkke/silkkeconnect", open "ST_App_IDs"
+3 : Go to "Content/Silkke/silkkeconnect", open "ST_App_IDs", paste the **client_id** and **secret_id**.
 
 ![Group 4](https://github.com/user-attachments/assets/89766c5a-db55-4d37-bc4c-fa3d76c9aaa6)
-
-
-
-* The basemesh and also some avatars are available for testing.
-
 
 
 
