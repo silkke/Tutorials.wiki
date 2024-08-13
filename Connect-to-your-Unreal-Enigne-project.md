@@ -41,13 +41,14 @@ You will have this new application added to "application" with details.
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/ue_plugin_WebBrowser.jpg)
 ![](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/plugin_5.png)
 
+- [Advance features to setup characters in your scene](https://github.com/silkke/Tutorials/wiki/Retargeting)
 
 
+## Give access to our digital human to connect into your app.
 
-## 3: Build your project
+The only way to get a digital human into your project is to login from a silkke account. To enable this features you need to build the project.
 
-To build your project on windows platform:
- - Click on "Platforms" -> "Windows" -> "Package Project"
+ - "Platforms" -> "Windows" -> "Package Project"
 
 <p align="left">
   <img src="https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/SilkkeConnectUE/Quick_Start_Guide/build_project.png">
