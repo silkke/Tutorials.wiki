@@ -7,7 +7,7 @@ You will have this new application added to "application" with details.
 
 # Link your application to silkke connect.
 
-## Requirements:
+## Requirements
 
 * Our Unreal Engine **silkkeconnect** project: [here](https://s3.eu-west-1.amazonaws.com/builds.silkke.net/Github/silkkeconnect_5_3_UE.zip)
 
