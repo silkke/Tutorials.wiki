@@ -14,6 +14,9 @@ If you are interested in our CaptureKit, please contact us to receive it at dev@
 ### 3/ Send the scan data.
 Once the capture is complete, you will be asked to send us the photos in a zip file, along with specific information for each model session. This data will allow us to initiate the digital human creation process.
 
+_**Please ensure you have a valid dress code and position code before scanning. Invalid codes may result in issues with your results.**_
+
+
 Below are the additional steps to complete the process:
 
 - Put all the photos in PNG format into a zip file.
