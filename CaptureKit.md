@@ -45,5 +45,5 @@ If the scan is an "undress" session, the participant will also have a few custom
 Then, there are two possibilities:
 
 The participant is featured as the main character in an event video co-produced by our two companies.
-You integrate their digital human into one of your applications using our plugin : 
+You integrate their digital human into one of your applications using our plugin : [Plugin Unreal Engine](https://github.com/silkke/Tutorials/wiki/Connect-to-your-Unreal-Engine-project)
 
